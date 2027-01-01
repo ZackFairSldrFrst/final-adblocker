@@ -17,9 +17,9 @@ It runs on the same battle-tested blocking engine that powers one of the most wi
 
 You do not need the Chrome Web Store. You load the folder straight into Chrome, which is free and always works.
 
-1. **Download the code.** Click the green **Code** button on this page, then **Download ZIP** (or [click here](https://github.com/ZackFairSldrFrst/final-adblocker/archive/refs/heads/main.zip)).
-2. **Unzip it.** You will get a folder called `final-adblocker-main`.
-3. **Rename the folder to `FinalAdblocker` and move it into your Downloads folder.** The path should be:
+1. **Download the latest release.** Open [Releases](https://github.com/ZackFairSldrFrst/final-adblocker/releases/latest) and download `FinalAdblocker-v….zip` (every version is there, with the version number and date). If you prefer, the green **Code** button also works.
+2. **Unzip it.** The release zip already contains a folder called `FinalAdblocker`.
+3. **Move that `FinalAdblocker` folder into your Downloads folder.** The path should be:
    - Mac: `/Users/yourname/Downloads/FinalAdblocker`
    - Windows: `C:\Users\yourname\Downloads\FinalAdblocker`
 
