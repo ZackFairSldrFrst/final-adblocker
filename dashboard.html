@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Final Adblocker — Stats</title>
+<link rel="icon" href="img/icon_128.png">
+<link rel="stylesheet" href="css/fa.css">
+</head>
+<body class="fa-page">
+<main class="fa-wrap">
+
+    <header class="fa-head">
+        <span class="fa-brand">
+            <img class="fa-mark" src="img/logo.svg" alt="" width="24" height="24">
+            <span>Final Adblocker</span>
+        </span>
+        <span class="fa-version" id="version"></span>
+    </header>
+
+    <section class="fa-hero-block">
+        <p class="fa-eyebrow" id="since">Counting your blocks</p>
+        <h1 class="fa-total" id="total">0</h1>
+        <p class="fa-total-sub" id="totalSub">ads and trackers blocked</p>
+    </section>
+
+    <section class="fa-tiles">
+        <div class="fa-tile">
+            <span class="fa-tile-label">Today</span>
+            <span class="fa-tile-value" id="today">0</span>
+            <span class="fa-tile-note" id="todayNote">so far</span>
+        </div>
+        <div class="fa-tile">
+            <span class="fa-tile-label">Last 7 days</span>
+            <span class="fa-tile-value" id="week">0</span>
+            <span class="fa-tile-note" id="weekNote"></span>
+        </div>
+        <div class="fa-tile">
+            <span class="fa-tile-label">Best day</span>
+            <span class="fa-tile-value" id="best">0</span>
+            <span class="fa-tile-note" id="bestNote"></span>
+        </div>
+    </section>
+
+    <section class="fa-card">
+        <div class="fa-card-head">
+            <h2>Last 14 days</h2>
+            <span class="fa-version" id="chartTotal"></span>
+        </div>
+        <div class="fa-chart" id="chart" role="img" aria-label="Blocked requests per day for the last 14 days"></div>
+        <div class="fa-chart-foot">
+            <span id="chartStart"></span>
+            <span>Today</span>
+        </div>
+    </section>
+
+    <section class="fa-card">
+        <div class="fa-card-head">
+            <h2>Updates</h2>
+            <span class="fa-version" id="currentVersion"></span>
+        </div>
+        <p class="fa-update-line">
+            <span class="fa-dot" id="upDot" data-tone="ok"></span>
+            <span id="upHeadline">Up to date</span>
+        </p>
+        <p class="fa-muted" id="upDetail"></p>
+        <div class="fa-actions">
+            <button class="fa-btn fa-btn-primary" id="install" type="button" hidden>Install update</button>
+            <button class="fa-btn" id="check" type="button">Check for updates</button>
+        </div>
+        <p class="fa-note" id="upNote"></p>
+    </section>
+
+    <section class="fa-card">
+        <div class="fa-card-head">
+            <h2>Paused sites</h2>
+        </div>
+        <p class="fa-muted" id="pausedEmpty">Nothing is paused. Ads are blocked on every site.</p>
+        <ul class="fa-list" id="pausedList" hidden></ul>
+    </section>
+
+    <footer class="fa-colophon">
+        <p>Free and open source. Everything happens on your computer. The only thing it ever fetches is a small version file from GitHub, to check for updates.</p>
+        <button class="fa-link" id="reset" type="button">Reset stats</button>
+    </footer>
+
+</main>
+<script type="module" src="js/fa-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+name: Release
+
+# Every push to main cuts a new version: the version number in manifest.json
+# is bumped to the current date and time (UTC), update.json is rebuilt with a
+# hash of every extension file, and both are committed back as "Release v...".
+# Installed copies of Final Adblocker read update.json and pick up the change.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]' && !startsWith(github.event.head_commit.message || '', 'Release v')
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Bump version and rebuild update.json
+        run: node tools/release.mjs
+
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name "Final Adblocker Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json update.json
+          VERSION="$(node -p "require('./manifest.json').version")"
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+          else
+            git commit -m "Release v${VERSION}"
+            git push
+          fi

@@ -1,0 +1,5 @@
+.DS_Store
+log.txt
+node_modules/
+__pycache__/
+_metadata/

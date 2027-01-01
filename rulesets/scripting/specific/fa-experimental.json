@@ -1,0 +1,1 @@
+{"rulesetId":"fa-experimental","selectors":["{\"selector\":\"ytd-app[is-watch-page] .snackbarViewModelEngagementBarWrapper\",\"tasks\":[[\"has-text\",\"/interruptions/\"]]}"],"selectorLists":["0"],"selectorListRefs":[0],"hostnames":["www.youtube.com"],"hasEntities":false,"regexes":[]}

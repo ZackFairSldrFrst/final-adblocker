@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Final Adblocker</title>
+<link rel="stylesheet" href="css/fa.css">
+</head>
+<body class="fa-popup">
+<main id="app">
+
+    <header class="fa-head">
+        <span class="fa-brand">
+            <img class="fa-mark" src="img/logo.svg" alt="" width="22" height="22">
+            <span>Final Adblocker</span>
+        </span>
+        <span class="fa-version" id="version"></span>
+    </header>
+
+    <section class="fa-site">
+        <h1 class="fa-host" id="host">&nbsp;</h1>
+        <p class="fa-status">
+            <span class="fa-dot" id="siteDot" data-tone="muted"></span>
+            <span id="siteStatus">Checking this page</span>
+        </p>
+    </section>
+
+    <button class="fa-toggle" id="toggle" type="button" aria-pressed="true" hidden>
+        <span id="toggleLabel">Blocking this site</span>
+        <span class="fa-switch" aria-hidden="true"><span class="fa-knob"></span></span>
+    </button>
+
+    <section class="fa-numbers" id="numbers" hidden>
+        <div class="fa-hero" id="hero">
+            <span class="fa-count" id="pageCount">0</span>
+            <span class="fa-count-label">blocked on this page</span>
+        </div>
+        <p class="fa-line">
+            <span id="totalCount">0</span> blocked all time
+            <span class="fa-sep">·</span>
+            <span id="todayCount">0</span> today
+        </p>
+    </section>
+
+    <section class="fa-update" id="updateBox" hidden>
+        <button class="fa-install" id="install" type="button">
+            <span class="fa-install-text">
+                <span class="fa-install-title" id="installTitle">Update available</span>
+                <span class="fa-install-sub" id="installSub">Tap to install. It takes a second.</span>
+            </span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4v12m0 0-4.5-4.5M12 16l4.5-4.5M5 20h14"/>
+            </svg>
+        </button>
+        <p class="fa-update-note" id="updateNote" hidden></p>
+    </section>
+
+    <footer class="fa-foot">
+        <p class="fa-update-status">
+            <span class="fa-dot" id="updateDot" data-tone="muted"></span>
+            <span id="updateStatus">Checking for updates</span>
+        </p>
+        <div class="fa-foot-row">
+            <button class="fa-link" id="check" type="button">Check for updates</button>
+            <button class="fa-link" id="stats" type="button">Stats &rarr;</button>
+        </div>
+    </footer>
+
+</main>
+<script type="module" src="js/fa-popup.js"></script>
+</body>
+</html>
