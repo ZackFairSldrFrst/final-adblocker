@@ -1,7 +1,7 @@
 /*******************************************************************************
 
     Final Adblocker - a simple, fast content blocker
-    Copyright (C) 2020-present Raymond Hill
+    Copyright (C) 2020-present Final Adblocker contributors
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -602,8 +602,8 @@ export const removableHTTPHeaders = new Set([
 ]);
 
 export const preparserIfTokens = new Set([
-    'ext_ublock',
-    'ext_ubol',
+    'ext_fa',
+    'ext_fal',
     'ext_devbuild',
     'env_brave',
     'env_chromium',
@@ -4253,8 +4253,8 @@ export const proceduralOperatorTokens = new Map([
 export const utils = (( ) => {
 
     const preparserTokens = new Map([
-        [ 'ext_ublock', 'ublock' ],
-        [ 'ext_ubol', 'ubol' ],
+        [ 'ext_fa', 'fa' ],
+        [ 'ext_fal', 'fal' ],
         [ 'ext_devbuild', 'devbuild' ],
         [ 'env_brave', 'brave' ],
         [ 'env_chromium', 'chromium' ],

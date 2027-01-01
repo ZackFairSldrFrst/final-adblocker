@@ -11,7 +11,7 @@ One switch. Nothing to set up. No store, no account, no tracking.</p>
 
 Final Adblocker blocks ads, trackers, pop-ups and other junk on every website you open, including **YouTube** (video ads are skipped, not just hidden). There is nothing to configure: it is on from the moment you install it, and the only control is one switch to pause it on a site when you need to.
 
-It runs on the same battle-tested blocking engine that powers one of the most widely used ad blockers in the world, rebuilt with a new, deliberately simple interface. Everything is open source under the GPLv3 licence.
+It is built on a fast, battle-tested blocking engine, wrapped in a deliberately simple interface. Everything is open source under the GPLv3 licence.
 
 ## Install (about 1 minute)
 

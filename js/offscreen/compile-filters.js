@@ -1,7 +1,7 @@
 /*******************************************************************************
 
     Final Adblocker - a simple, fast content blocker
-    Copyright (C) 2026-present Raymond Hill
+    Copyright (C) 2026-present Final Adblocker contributors
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -345,8 +345,8 @@ async function updateList(list) {
             'chromium',
             'native_css_has',
             'mv3',
-            'ublock',
-            'ubol',
+            'fa',
+            'fal',
         ],
     };
     const asset = { urls: [ list.id ] };

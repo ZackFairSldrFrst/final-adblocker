@@ -16,7 +16,7 @@ Each list keeps its own licence from its authors.
 
 ## Libraries
 
-- **s14e-serializer** and **lz4-wasm** (serialisation helpers, MIT): https://github.com/gorhill/s14e-serializer
+- **s14e-serializer** and **lz4-wasm** (serialisation helpers, MIT)
 - **CodeMirror** (text editor used in the developer tools pages, MIT): https://codemirror.net
 - **Icon set** by Font Awesome (CC BY 4.0): https://fontawesome.com
 
