@@ -43,6 +43,15 @@ Click the icon in your toolbar. That is the whole app:
 
 No filter lists to choose. No rule editor. No settings page with 80 switches. If you want the defaults, it already has the defaults.
 
+<p align="center">
+  <img src="docs/popup-light.png" width="300" alt="The Final Adblocker popup: one switch, the site name, and how many ads it blocked">
+  <img src="docs/popup-dark.png" width="300" alt="The same popup in dark mode">
+</p>
+
+<p align="center">
+  <img src="docs/dashboard-light.png" width="760" alt="The stats dashboard: total blocked, last 14 days chart, updates and paused sites">
+</p>
+
 ## Does it really block YouTube ads?
 
 Yes. It uses network rules to stop the ad requests before they load, plus scriptlets to skip the ads YouTube plays inside the video player. You will not see the "Ad will end in 5..." card.
