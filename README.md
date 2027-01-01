@@ -128,6 +128,10 @@ The repository root **is** the extension: `manifest.json`, `popup.html`, `dashbo
 
 **Why is the update check every 6 hours?** It is a single tiny JSON file, so it is cheap for GitHub and for you. You can always press **Check for updates** in the dashboard to check right away.
 
+## Support the project
+
+Final Adblocker is free, has no ads and no paid tier. If it saves you time, you can buy the author a coffee: **[ko-fi.com/zackfairsldrfrst](https://ko-fi.com/zackfairsldrfrst)**. Donations are optional and go straight to keeping the rules and the updater running.
+
 ## Credits and licence
 
 Final Adblocker is built on the open-source blocking engine by Raymond Hill and contributors, and uses community filter lists. See [CREDITS.md](CREDITS.md) for the full list. Licensed under [GPLv3](LICENSE.txt).

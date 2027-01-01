@@ -38,6 +38,7 @@ const ui = {
     upNote: $('upNote'),
     pausedEmpty: $('pausedEmpty'),
     pausedList: $('pausedList'),
+    donate: $('donate'),
     reset: $('reset'),
 };
 
@@ -159,6 +160,9 @@ function paintUpdate() {
     const current = update.current || '';
     const latest = update.latest || '';
     const savedForLater = update.applied && update.applied !== current;
+    if ( ui.donate && typeof update.donate === 'string' && /^https:\/\//.test(update.donate) ) {
+        ui.donate.href = update.donate;
+    }
 
     ui.version.textContent = current ? `v${current}` : '';
     ui.currentVersion.textContent = current ? `on v${current}` : '';

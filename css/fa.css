@@ -355,6 +355,12 @@ body.fa-popup {
     gap: 10px;
 }
 
+.fa-foot-links {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+}
+
 /* ---------------------------------------------------------------------------
    Stats page (dashboard)
    ------------------------------------------------------------------------ */
@@ -639,6 +645,12 @@ body.fa-page { min-height: 100vh; }
     color: var(--muted);
 }
 .fa-colophon p { margin: 0; max-width: 46ch; line-height: 1.5; }
+
+.fa-colophon-links {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+}
 
 @media (max-width: 560px) {
     .fa-wrap { padding: 26px 20px 54px; }

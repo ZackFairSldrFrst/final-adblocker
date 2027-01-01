@@ -31,6 +31,7 @@ const ui = {
     updateStatus: $('updateStatus'),
     check: $('check'),
     stats: $('stats'),
+    donate: $('donate'),
     version: $('version'),
 };
 
@@ -135,6 +136,11 @@ function paintUpdate() {
     }
     ui.updateDot.dataset.tone = tone;
     ui.updateStatus.textContent = text;
+
+    // The Donate link can be pointed somewhere else from update.json.
+    if ( ui.donate && typeof update.donate === 'string' && /^https:\/\//.test(update.donate) ) {
+        ui.donate.href = update.donate;
+    }
 
     // The update button
     const showInstall = update.available === true && savedForLater === false;

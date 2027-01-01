@@ -21,6 +21,8 @@ const ALARM = 'faUpdateCheck';
 const PERIOD_MIN = 360;
 const MIN_GAP_MS = 15 * 60 * 1000;
 const DOWNLOAD_FOLDER = 'FinalAdblocker';
+// Where the "Donate" link points. update.json can override this remotely.
+export const DONATE_URL = 'https://ko-fi.com/zackfairsldrfrst';
 
 const ICON_ON = { 16: '/img/icon_16.png', 32: '/img/icon_32.png', 64: '/img/icon_64.png', 128: '/img/icon_128.png' };
 const ICON_NEW = { 16: '/img/icon_16_new.png', 32: '/img/icon_32_new.png', 64: '/img/icon_64_new.png', 128: '/img/icon_128_new.png' };
@@ -34,6 +36,7 @@ let state = {
     busy: false,
     applied: '',
     autoDownloads: false,
+    donate: '',
 };
 let loaded = false;
 let checking = null;
@@ -137,6 +140,9 @@ export async function checkForUpdate(force = false) {
             const data = await fetchLatest();
             state.latest = data.version;
             state.published = data.published || '';
+            if ( typeof data.donate === 'string' && /^https:\/\//.test(data.donate) ) {
+                state.donate = data.donate;
+            }
             state.error = '';
             state.checkedAt = Date.now();
         } catch ( e ) {
@@ -165,6 +171,7 @@ export async function getUpdateState() {
         busy: state.busy || applying !== null,
         applied: state.applied,
         autoDownloads: state.autoDownloads === true,
+        donate: state.donate || DONATE_URL,
     };
 }
 

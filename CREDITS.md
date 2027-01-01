@@ -33,6 +33,10 @@ Each list keeps its own licence from its authors.
 
 - **Instrument Sans** and **Instrument Serif** by Instrument, under the SIL Open Font License 1.1 (bundled in `fonts/`)
 
+## Supporting the project
+
+Final Adblocker is free to use. Donations are welcome at https://ko-fi.com/zackfairsldrfrst
+
 ## Licence
 
 Final Adblocker is released under the **GNU General Public License v3.0**. See

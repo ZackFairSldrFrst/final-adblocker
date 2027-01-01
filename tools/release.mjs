@@ -94,6 +94,7 @@ for ( const rel of walk(ROOT).sort() ) {
 const update = {
     version,
     published: new Date().toISOString(),
+    donate: 'https://ko-fi.com/zackfairsldrfrst',
     files,
 };
 writeFileSync(join(ROOT, 'update.json'), JSON.stringify(update, null, 2) + '\n');
