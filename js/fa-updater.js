@@ -177,7 +177,42 @@ export async function getUpdateState() {
 
 /******************************************************************************/
 
-function downloadOne(url, filename) {
+function mimeFor(path) {
+    if ( path.endsWith('.json') ) { return 'application/json'; }
+    if ( path.endsWith('.js') || path.endsWith('.mjs') ) { return 'text/javascript'; }
+    if ( path.endsWith('.css') ) { return 'text/css'; }
+    if ( path.endsWith('.html') || path.endsWith('.htm') ) { return 'text/html'; }
+    if ( path.endsWith('.txt') || path.endsWith('.md') ) { return 'text/plain'; }
+    if ( path.endsWith('.png') ) { return 'image/png'; }
+    if ( path.endsWith('.svg') ) { return 'image/svg+xml'; }
+    if ( path.endsWith('.woff2') ) { return 'font/woff2'; }
+    return 'application/octet-stream';
+}
+
+function toBase64(buffer) {
+    const bytes = new Uint8Array(buffer);
+    let out = '';
+    for ( let i = 0; i < bytes.length; i += 0x8000 ) {
+        out += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    }
+    return btoa(out);
+}
+
+// Download one file into the extension's own folder. GitHub serves files as
+// plain text, so Chrome would save them with a .txt extension; fetching the
+// bytes here and handing chrome.downloads a data: URL keeps the real name.
+async function downloadOne(url, filename, path) {
+    let dataUrl;
+    try {
+        const res = await fetch(url, { cache: 'no-store' });
+        if ( res.ok !== true ) {
+            return { ok: false, error: `GitHub answered ${res.status}` };
+        }
+        const buffer = await res.arrayBuffer();
+        dataUrl = `data:${mimeFor(path)};base64,${toBase64(buffer)}`;
+    } catch ( e ) {
+        return { ok: false, error: String(e?.message || e) };
+    }
     return new Promise(resolve => {
         const listener = delta => {
             if ( delta.id !== id ) { return; }
@@ -191,7 +226,7 @@ function downloadOne(url, filename) {
         };
         let id;
         browser.downloads.download({
-            url,
+            url: dataUrl,
             filename,
             conflictAction: 'overwrite',
             saveAs: false,
@@ -235,7 +270,7 @@ async function applyWithDownloads(remote) {
     const stamp = '?v=' + encodeURIComponent(remote.version);
     let failed = '';
     for ( const path of changed ) {
-        const res = await downloadOne(RAW_BASE + path + stamp, `${DOWNLOAD_FOLDER}/${path}`);
+        const res = await downloadOne(RAW_BASE + path + stamp, `${DOWNLOAD_FOLDER}/${path}`, path);
         if ( res.ok !== true ) {
             failed = `${path}: ${res.error}`;
             break;
@@ -245,7 +280,7 @@ async function applyWithDownloads(remote) {
         return { ok: false, method: 'downloads', error: failed, changed: changed.length };
     }
     // Keep the hash list in the folder in step with the files just written.
-    await downloadOne(UPDATE_URL + stamp, `${DOWNLOAD_FOLDER}/update.json`);
+    await downloadOne(UPDATE_URL + stamp, `${DOWNLOAD_FOLDER}/update.json`, 'update.json');
     return { ok: true, method: 'downloads', changed: changed.length, reload: true };
 }
 
