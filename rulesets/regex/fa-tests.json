@@ -6,7 +6,7 @@
  "condition": {
   "initiatorDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "regexFilter": "bnf3\\.js$"
  },

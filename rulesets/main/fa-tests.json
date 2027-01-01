@@ -6,7 +6,7 @@
  "condition": {
   "requestDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "resourceTypes": [
    "image"
@@ -23,7 +23,7 @@
  "condition": {
   "requestDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "resourceTypes": [
    "script"
@@ -40,7 +40,7 @@
  "condition": {
   "requestDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "resourceTypes": [
    "script"
@@ -57,7 +57,7 @@
  "condition": {
   "requestDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "requestMethods": [
    "head"
@@ -80,7 +80,7 @@
  "condition": {
   "initiatorDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "resourceTypes": [
    "image"
@@ -100,7 +100,7 @@
  "condition": {
   "initiatorDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "resourceTypes": [
    "xmlhttprequest"
@@ -120,7 +120,7 @@
  "condition": {
   "initiatorDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "resourceTypes": [
    "xmlhttprequest"
@@ -144,7 +144,7 @@
  "condition": {
   "requestDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "resourceTypes": [
    "sub_frame"
@@ -169,7 +169,7 @@
  "condition": {
   "requestDomains": [
    "localhost",
-   "ublockorigin.github.io"
+   "finaladblocker.github.io"
   ],
   "resourceTypes": [
    "image",

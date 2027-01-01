@@ -342,7 +342,7 @@
   "storage": {
     "managed_schema": "managed_storage.json"
   },
-  "version": "2026.1231.2344",
+  "version": "2027.0101.0140",
   "web_accessible_resources": [
     {
       "resources": [

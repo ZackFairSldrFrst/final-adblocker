@@ -143,7 +143,7 @@
  },
  {
   "id": "adguard-mobile",
-  "name": "AdGuard/uBO – Mobile Ads",
+  "name": "AdGuard – Mobile Ads",
   "group": "ads",
   "enabled": false,
   "tags": "mobile",
@@ -190,7 +190,7 @@
  },
  {
   "id": "adguard-spyware-url",
-  "name": "AdGuard/uBO – URL Tracking Protection",
+  "name": "AdGuard – URL Tracking Protection",
   "group": "privacy",
   "enabled": false,
   "homeURL": "https://github.com/ZackFairSldrFrst/final-adblocker",
@@ -235,7 +235,7 @@
  },
  {
   "id": "annoyances-cookies",
-  "name": "EasyList/uBO – Cookie Notices",
+  "name": "EasyList – Cookie Notices",
   "group": "annoyances",
   "enabled": false,
   "homeURL": "https://github.com/easylist/easylist#fanboy-lists",
@@ -258,7 +258,7 @@
  },
  {
   "id": "annoyances-overlays",
-  "name": "EasyList/uBO – Overlay Notices",
+  "name": "EasyList – Overlay Notices",
   "group": "annoyances",
   "enabled": false,
   "homeURL": "https://github.com/easylist/easylist#fanboy-lists",

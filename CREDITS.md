@@ -1,37 +1,32 @@
 # Credits
 
-Final Adblocker would not exist without the work of other people. This file
-says who did what.
-
-## The blocking engine
-
-The network filtering, cosmetic filtering, scriptlet engine, ruleset compiler
-and default blocking rules come from **uBlock Origin Lite**, written by
-**Raymond Hill** (gorhill) and contributors, and released under the GPLv3:
-
-- https://github.com/gorhill/uBlock
-- https://github.com/uBlockOrigin/uBOL-home
-
-The interface in this repository (the one-switch popup, the stats dashboard,
-the updater and the icons) is new. The engine underneath is theirs, and the
-licence of this project is GPLv3 to match.
+Final Adblocker is free and open source. This file lists the work it builds on.
 
 ## Filter lists
 
-The blocking rules bundled in `rulesets/` are compiled from community filter
-lists:
+The blocking rules in `rulesets/` are compiled from community-maintained filter lists:
 
-- **uBlock filters** (ads, trackers, badware) by the uBlock Origin community, GPLv3
-- **EasyList** and **EasyPrivacy** by the EasyList authors, https://easylist.to
-- **Peter Lowe's Ad and tracking server list**, https://pgl.yoyo.org/adservers
-- **URLhaus malicious URL blocklist** by the malware-filter project, https://gitlab.com/malware-filter/urlhaus-filter
-- Other optional lists come from the same upstream ruleset set (AdGuard, Annoyances, regional lists, and more)
+- **EasyList** and **EasyPrivacy**, by the EasyList authors: https://easylist.to
+- **Peter Lowe's Ad and tracking server list**: https://pgl.yoyo.org/adservers
+- **URLhaus malicious URL blocklist**, by the malware-filter project: https://gitlab.com/malware-filter/urlhaus-filter
+- The core ad, tracker and badware rulesets, compiled from the community filter-list project that shares its rules under GPLv3
+- Optional lists (annoyances, regional lists and more) come from the same open filter-list ecosystem
 
 Each list keeps its own licence from its authors.
 
+## Libraries
+
+- **s14e-serializer** and **lz4-wasm** (serialisation helpers, MIT): https://github.com/gorhill/s14e-serializer
+- **CodeMirror** (text editor used in the developer tools pages, MIT): https://codemirror.net
+- **Icon set** by Font Awesome (CC BY 4.0): https://fontawesome.com
+
 ## Fonts
 
-- **Instrument Sans** and **Instrument Serif** by Instrument, under the SIL Open Font License 1.1 (bundled in `fonts/`)
+- **Instrument Sans** and **Instrument Serif**, by Instrument, under the SIL Open Font License 1.1 (bundled in `fonts/`)
+
+## Interface and updates
+
+The interface in this repository (the one-switch popup, the stats dashboard, the updater, the icons and this README) was written for Final Adblocker. The blocking engine underneath is a fork of an earlier GPLv3 content-blocker codebase, with the names, pages and design replaced.
 
 ## Supporting the project
 
@@ -42,4 +37,4 @@ Final Adblocker is free to use. Donations are welcome at https://ko-fi.com/zackf
 Final Adblocker is released under the **GNU General Public License v3.0**. See
 [LICENSE.txt](LICENSE.txt).
 
-Not affiliated with Google, Chrome, or uBlock Origin.
+Not affiliated with Google or Chrome.

@@ -134,6 +134,6 @@ Final Adblocker is free, has no ads and no paid tier. If it saves you time, you 
 
 ## Credits and licence
 
-Final Adblocker is built on the open-source blocking engine by Raymond Hill and contributors, and uses community filter lists. See [CREDITS.md](CREDITS.md) for the full list. Licensed under [GPLv3](LICENSE.txt).
+Final Adblocker is built on an open-source GPLv3 blocking engine and uses community filter lists. See [CREDITS.md](CREDITS.md) for the full list. Licensed under [GPLv3](LICENSE.txt).
 
 Not affiliated with Google or Chrome.

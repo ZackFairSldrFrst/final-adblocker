@@ -28,7 +28,7 @@
 const lowlyGeneric = new Map(/* 2 */[[26178,"#gcf #gcf1 .fail"],[11554,"#ef #gcf2 .fail"]]);
 const highlyGeneric = /* 0 */"";
 const exceptions = /* 2 */["#ef #gcf2 .fail","#ef #gcf2 .fail"];
-const hostnames = /* 2 */["localhost","ublockorigin.github.io"];
+const hostnames = /* 2 */["localhost","finaladblocker.github.io"];
 const hasEntities = false;
 
 self.genericSelectorMaps = self.genericSelectorMaps ?? [];

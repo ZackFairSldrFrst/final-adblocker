@@ -70,7 +70,9 @@ if ( forced ) {
 } else if ( noBump !== true ) {
     const stamp = nowStamp();
     // Never go backwards: if this minute is not newer, step one minute past the old one.
-    if ( stamp <= version ) {
+    if ( stamp > version ) {
+        version = stamp;
+    } else {
         const [y, md, hm] = version.split('.');
         let total = Number(hm.slice(0, 2)) * 60 + Number(hm.slice(2, 4)) + 1;
         const day = new Date(Date.UTC(Number(y), Number(md.slice(0, 2)) - 1, Number(md.slice(2, 4))));
