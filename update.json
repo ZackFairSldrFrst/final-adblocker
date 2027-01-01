@@ -1,6 +1,6 @@
 {
-  "version": "2027.0101.0152",
-  "published": "2027-01-01T02:13:34.138Z",
+  "version": "2027.0101.0221",
+  "published": "2027-01-01T02:21:58.227Z",
   "donate": "https://ko-fi.com/zackfairsldrfrst",
   "files": {
     "LICENSE.txt": "e73d33841f942fa73aa5a63d4a6399cc39a29564db1dbca0915485842fcb236d",
@@ -436,7 +436,7 @@
     "lib/regexanalyzer/regex.js": "5191149eb2577fab7a67ef10c7bb3e165c75c7b242a4f9d5215d0e7589a141cb",
     "lib/s14e-serializer.js": "83f22f9577e24a42ba350b6640775092f59b6803c565164224c895392878904b",
     "managed_storage.json": "8986ab5d9a3cf10fea277e7477e0b3a82960cf6c7078c87ed7cd1cce7d3a2583",
-    "manifest.json": "7e1dd0b432bff1a9cd8b77a1c3a9ded066e352b88e01880de5a1e05cdd408886",
+    "manifest.json": "e766cc571e1726ec276263b2359fe42f061f0fc5c6a2ef72fa1bbcf63bda011e",
     "matched-rules.html": "b7e4d9576ef32c51e2ee4b0ca9ab10471fdef1399f3d5d7e8606354107218ea7",
     "picker-ui.html": "eb95afe6ab8cc996d7b4ff7ab784f2781a433c96302fcc3e4682532795b364a8",
     "popup.html": "89e15c13d63207badc337f29ed20cafb266448da0a909dde373d10bfbb6f1073",
