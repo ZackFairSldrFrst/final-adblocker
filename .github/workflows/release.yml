@@ -40,3 +40,17 @@ jobs:
             git commit -m "Release v${VERSION}"
             git push
           fi
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          VERSION="$(node -p "require('./manifest.json').version")"
+          TAG="v${VERSION}"
+          rm -rf /tmp/fa-rel && mkdir -p /tmp/fa-rel/FinalAdblocker
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'docs' --exclude 'tools' --exclude '_metadata' --exclude '.gitignore' ./ /tmp/fa-rel/FinalAdblocker/
+          (cd /tmp/fa-rel && zip -qr "FinalAdblocker-${TAG}.zip" FinalAdblocker)
+          gh release create "${TAG}" "/tmp/fa-rel/FinalAdblocker-${TAG}.zip" \
+            --title "Final Adblocker ${TAG}" \
+            --notes "Download **FinalAdblocker-${TAG}.zip**, unzip it, then load the folder in Chrome at chrome://extensions (Developer mode, Load unpacked). Updates install themselves from the repo."
